@@ -1,6 +1,7 @@
 a=int(input())
-b=int(input())
-if a>b:
-    print(a)
+if a>0:
+    print("+")
+elif a<0:
+    print("-")
 else:
-    print(b)
+    print("0")
