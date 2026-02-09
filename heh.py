@@ -1,3 +1,6 @@
-for i in range(1, 11):
-    m=i*2
-    print(m)
+a=int(input())
+if a>1000:
+    pa=a*0.9
+    print(pa)
+else:
+    print(a)
